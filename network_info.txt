@@ -1,0 +1,2 @@
+IP ADDRES :  inet 192.168.1.28/24 brd 192.168.1.255
+GATE AWAY : default via 192.168.1.1 dev eth0 proto dhcp src 192.168.1.28 metric 100

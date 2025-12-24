@@ -1,0 +1,16 @@
+#Port 22
+#PermitRootLogin prohibit-password
+#MaxAuthTries 6
+#PasswordAuthentication yes
+# PasswordAuthentication.  Depending on your PAM configuration,
+# the setting of "PermitRootLogin prohibit-password".
+# PAM authentication, then enable this but set PasswordAuthentication
+#GatewayPorts no
+
+Port : pintu masuknya adalah 22
+PermitRootlogin : Roor diizinkan login melalui ssh
+Maxauthries : batas 6x salah 
+PaswordAuthentication : bisa menggunakan pasword ssh
+PAM : belum diatur
+gateaway : jalur koneksi pribadi 
+

@@ -1,0 +1,4 @@
+sudo ufw status : lihat status firewall
+sudo ufw enable : mengaktifkan firewall
+sudo ufw allow 22/tcp : add rule
+sudo ufw show added : list rules

@@ -1,0 +1,5 @@
+Nmap | Nmap version 7.98 ( https://nmap.org )
+Wireshark | Wireshark 4.6.0.
+tcpdump | tcpdump version 4.99.5
+aircrack-ng | /usr/bin/aircrack-ng
+burpsuite | /usr/bin/burpsuite

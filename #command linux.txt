@@ -34,6 +34,7 @@ awk : pemrosesan teks dan analisis data
 sort : untuk menyusun teks secara berurutan
 sort [nama file] | uniq : menghapus file duplikat
 ifconfig : melihat ip addres linux
+
 ip addr show : melihat ip adres
 sudo netstat -tuln : melihat layanan yang menunggu koneksi
 sudo systemctl enable shh : untuk membuat ssh
