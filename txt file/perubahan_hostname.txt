@@ -1,0 +1,7 @@
+hostname lama : grypho@kali 
+hostname baru : grypho@gry-lab
+command yg digunakan 
+uname -a : sistem info
+hostname : melihat hostname yg dipakai
+sudo hostnamectl set-hostname [hostname baru] : ganti hostname
+sudo nano /etc/hosts/ : ganti hostname secara manual

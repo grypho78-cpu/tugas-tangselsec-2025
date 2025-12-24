@@ -1,0 +1,10 @@
+Ubuntu dengan Kali sama
+Dan RedHat dengan CentOS sama
+Ubuntu & kali menggunakan apt/dpkg untuk package manager
+Redhat & CentOS menggunakan dnf/yum untuk package manager
+untuk init system ke 4 itu sama menggunakan systemd
+untuk SSH service name Ubuntu & Kali menggunakan ssh
+sedangkan RedHat dan CentOS menggunakan sshd
+Untuk Firewall tools Ubuntu & Kali menggunakan ufw
+Kali juga bisa memakai nftables
+sedangkan RedHat & CentOS itu menggunakan firewalld

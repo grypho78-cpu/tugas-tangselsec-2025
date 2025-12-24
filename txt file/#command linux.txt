@@ -1,0 +1,54 @@
+command Linux 
+hostname : hostname yg dipakai
+sudo hostnamectl set-hostname [nama hostname baru]
+uname -a : os dan architecture yang dipakai
+touch : membuat teks
+mkdir : membuat file baru 
+rm : menghapus file
+rm -r : menghapus file teks
+ls : membuat list dalam file 
+pwd : tempat file yg sedang kita buka
+mv : memindahkan dan RENAME file
+cp : membuat copyan file
+sudo : admin mode (root)
+sudo su : root 
+cat : membuka file berbasis teks
+head : membuka file teks baris awal 
+(head -n 1 : baris awal pertama)
+tail : membuka file teks baris terakhir
+(tail -n 1 : baris terakhir pertama) 
+wc : word count- menghitung jumlah baris,kata dan byte
+(wc -l : hanya baris_ wc -w : hanya kata wc -c : hanya byte)
+nano : mengedit file berbasis teks
+chmod : mengatur hak akses 
+(chmod 600 : hak akses hanya untuk owner)
+grep : mencari kata dalam file teks 
+-(grep -i : mencari kata dengan mengabaikan huruf kecil maupun besar)
+-(grep -v : memunculkan seluruh isi kecuali kata yg kita cari 'contoh : grep "hai" lab.txt -v)
+-(grep -n : memunculkan kata yg kita cari dan letak functionnya/barisnya)
+cut : untuk memotong teks berdasarkan karakter pembatas
+(cut -d ':' : untuk menentukan batasnya yaitu ":")
+(cut -d ':' -f 1 : f nya untuk fieldnya atau kolomnya)
+awk : pemrosesan teks dan analisis data 
+(awk -F : menentukan field separator dan awk -F ':' {print$1} untuk menentukan fieldnya/barisnya)
+sort : untuk menyusun teks secara berurutan
+sort [nama file] | uniq : menghapus file duplikat
+ifconfig : melihat ip addres linux
+ip addr show : melihat ip adres
+sudo netstat -tuln : melihat layanan yang menunggu koneksi
+sudo systemctl enable shh : untuk membuat ssh
+sudo systemctl start ssh : untuk memulai shh
+sudo systemctl status ssh : untuk melihat status ssh
+#untuk windows : ssh nama kali@[ip kali]
+ip route show : melihat route yg ada
+cat /etc/resolve.conf : network manager
+cat /etc/network/interfaces : melihat interfaces
+apt install ufw : download firewall
+sudo ufw status : melihat status firewall 
+sudo ufw enable : mengaktifkan firewall
+sudo ufw show added : melihat firewall
+
+
+
+KENDALA :
+UFW BELOM TERINSTAL : INSTAL UFW
